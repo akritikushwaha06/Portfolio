@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akriti Kushwaha | Frontend Developer</title>
+<meta name="description" content="Akriti Kushwaha — Frontend Developer building clean, responsive websites focused on simplicity and user experience. Portfolio, projects, skills and contact.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+<!-- Swiper -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+
+<!-- Styles -->
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<!-- ================= LOADING SCREEN ================= -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-logo">AK<span class="dot">.</span></span>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= CURSOR GLOW ================= -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ================= PARTICLES BG ================= -->
+<div id="particles-js"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#home" class="logo">Akriti<span>.</span>K</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+      <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+      <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="hero-container">
+    <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Akriti Kushwaha</h1>
+      <h2 class="hero-role">
+        I'm a <span class="typed-text" id="typed"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-desc">
+        I build clean and responsive websites with a focus on simplicity and user
+        experience. I enjoy turning simple ideas into visually appealing and
+        meaningful designs, and I'm constantly learning new technologies through
+        real projects.
+      </p>
+      <div class="hero-buttons">
+        <a href="assets/resume/Akriti_Kushwaha_Resume.pdf" class="btn btn-primary" download>
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fa-solid fa-paper-plane"></i> Hire Me
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/akritikushwaha06" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:akritikushwaha028@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image" data-aos="zoom-in" data-aos-duration="1200">
+      <div class="hero-image-glow"></div>
+      <div class="hero-image-ring"></div>
+      <img src="https://placehold.co/500x500/1a2436/8B5CF6?text=Akriti+Kushwaha" alt="Akriti Kushwaha profile photo" class="profile-img">
+      <div class="floating-badge badge-1"><i class="fa-brands fa-html5"></i></div>
+      <div class="floating-badge badge-2"><i class="fa-brands fa-css3-alt"></i></div>
+      <div class="floating-badge badge-3"><i class="fa-brands fa-github"></i></div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-down" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">About Me</p>
+    <h2 class="section-title">Get To Know Me</h2>
+  </div>
+
+  <div class="about-container">
+    <div class="about-image" data-aos="fade-right">
+      <div class="about-img-wrap">
+        <img src="https://placehold.co/450x550/0f1626/3B82F6?text=About+Photo" alt="Akriti Kushwaha">
+      </div>
+      <div class="about-exp-badge">
+        <h3>6+</h3>
+        <p>Projects<br>Built</p>
+      </div>
+    </div>
+
+    <div class="about-content" data-aos="fade-left">
+      <h3>I'm Akriti Kushwaha, a Frontend Developer who loves building for the web.</h3>
+      <p>
+        I'm a frontend developer passionate about building clean and user-friendly
+        interfaces. I enjoy learning new technologies and improving my skills
+        through real projects. Beyond code, I enjoy designing, writing, and turning
+        ideas into meaningful digital experiences.
+      </p>
+      <p>
+        Right now, I'm focused on improving my JavaScript skills and exploring
+        modern frontend development practices — one project at a time.
+      </p>
+
+      <div class="about-stats">
+        <div class="stat-card">
+          <h4><span class="counter" data-target="6">0</span>+</h4>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-card">
+          <h4><span class="counter" data-target="4">0</span>+</h4>
+          <p>Certifications</p>
+        </div>
+        <div class="stat-card">
+          <h4><span class="counter" data-target="6">0</span>+</h4>
+          <p>Technologies Learned</p>
+        </div>
+        <div class="stat-card">
+          <h4><span class="counter" data-target="8">0</span>+</h4>
+          <p>Achievements</p>
+        </div>
+      </div>
+
+      <div class="about-tabs">
+        <div class="about-tab-buttons">
+          <button class="tab-btn active" data-tab="journey">Currently Learning</button>
+          <button class="tab-btn" data-tab="education">Education</button>
+          <button class="tab-btn" data-tab="achievements">Achievements</button>
+        </div>
+
+        <div class="tab-content active" id="journey">
+          <div class="mini-timeline">
+            <div class="mini-item">
+              <span class="mini-dot"></span>
+              <div><h5>JavaScript</h5><p>Improving core and modern JavaScript skills</p></div>
+            </div>
+            <div class="mini-item">
+              <span class="mini-dot"></span>
+              <div><h5>Frontend Development</h5><p>Exploring modern frontend development practices</p></div>
+            </div>
+            <div class="mini-item">
+              <span class="mini-dot"></span>
+              <div><h5>UI Design</h5><p>Building UI clones and responsive layouts</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="education">
+          <div class="mini-timeline">
+            <div class="mini-item">
+              <span class="mini-dot"></span>
+              <div><h5>2025 — 2028</h5><p>Bachelor of Computer Applications (BCA), SHUATS (Sam Higginbottom University of Agriculture, Technology and Sciences)</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="achievements">
+          <div class="mini-timeline">
+            <div class="mini-item">
+              <span class="mini-dot"></span>
+              <div><h5>2019</h5><p>Participant, Guinness World Record & Golden Book of World Records — Largest Science Practical Lesson</p></div>
+            </div>
+            <div class="mini-item">
+              <span class="mini-dot"></span>
+              <div><h5>School Years</h5><p>House Captain, Class Monitor & Head Girl for junior classes</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="skills" id="skills">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">My Skills</p>
+    <h2 class="section-title">What I Bring To The Table</h2>
+  </div>
+
+  <div class="skills-container">
+
+    <div class="skill-group" data-aos="fade-up" data-aos-delay="0">
+      <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span><i class="fa-brands fa-html5"></i> HTML</span><span>90%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-percent="90"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span><i class="fa-brands fa-css3-alt"></i> CSS</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-percent="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span><i class="fa-brands fa-js"></i> JavaScript</span><span>60%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-percent="60"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+      <h3><i class="fa-solid fa-pen-ruler"></i> Design</h3>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span><span>85%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-percent="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span><i class="fa-solid fa-clone"></i> UI Cloning</span><span>80%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-percent="80"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span><i class="fa-brands fa-canva"></i> Canva / Graphic Design</span><span>75%</span></div>
+        <div class="skill-bar"><div class="skill-fill" data-percent="75"></div></div>
+      </div>
+    </div>
+
+    <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+      <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+      <div class="skill-icons-grid">
+        <div class="tool-icon" title="GitHub"><i class="fa-brands fa-github"></i></div>
+        <div class="tool-icon" title="VS Code"><i class="fa-solid fa-code"></i></div>
+        <div class="tool-icon" title="Canva"><i class="fa-brands fa-canva"></i></div>
+        <div class="tool-icon" title="Git"><i class="fa-brands fa-git-alt"></i></div>
+      </div>
+      <p style="color:var(--text-gray); font-size:0.85rem; margin-top:22px;">
+        Comfortable version-controlling projects with Git &amp; GitHub, building and
+        debugging in VS Code, and designing visuals in Canva.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">Services</p>
+    <h2 class="section-title">What I Can Do For You</h2>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+      <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+      <h3>Web Development</h3>
+      <p>Building clean, well-structured websites using HTML, CSS and JavaScript.</p>
+      <a href="#contact" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+      <h3>Responsive Websites</h3>
+      <p>Crafting websites that look and perform beautifully on every device and screen size.</p>
+      <a href="#contact" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+      <h3>Landing Page Design</h3>
+      <p>Simple, focused landing pages tailored to your brand and goals.</p>
+      <a href="#contact" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+      <h3>UI/UX Design</h3>
+      <p>Designing intuitive, visually appealing interfaces with attention to detail.</p>
+      <a href="#contact" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+      <div class="service-icon"><i class="fa-solid fa-clone"></i></div>
+      <h3>UI Cloning</h3>
+      <p>Recreating pixel-accurate interfaces from existing designs and products.</p>
+      <a href="#contact" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="500">
+      <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+      <h3>Website Maintenance</h3>
+      <p>Ongoing updates and small fixes to keep your website running smoothly.</p>
+      <a href="#contact" class="learn-more">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION / JOURNEY ================= -->
+<section class="experience" id="education">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">Education</p>
+    <h2 class="section-title">My Academic Journey</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item" data-aos="fade-up">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">2025 — 2028</span>
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <h4>SHUATS — Sam Higginbottom University of Agriculture, Technology and Sciences</h4>
+        <ul>
+          <li>Focused on web development, programming fundamentals, and real-world projects.</li>
+          <li>Building a portfolio of live websites alongside coursework.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-aos="fade-up">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">2026</span>
+        <h3>Certifications & Skill-Building</h3>
+        <h4>AWS Training & Certification, Canva Design School, TCS iON</h4>
+        <ul>
+          <li>Completed Fundamentals of Machine Learning and Artificial Intelligence (AWS).</li>
+          <li>Completed Canva Essentials and Graphic Design Essentials.</li>
+          <li>Completed Introduction to Soft Skills (TCS iON).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="timeline-item" data-aos="fade-up">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">2019</span>
+        <h3>World Record Participant</h3>
+        <h4>iScienceWORLD & Shri Mahaprabhu Public School</h4>
+        <ul>
+          <li>Contributed to a Guinness World Record & Golden Book of World Records title for "Largest Science Practical Lesson".</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="projects" id="projects">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">Portfolio</p>
+    <h2 class="section-title">Featured Projects</h2>
+  </div>
+
+  <div class="project-filters" data-aos="fade-up">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="web">Websites</button>
+    <button class="filter-btn" data-filter="clone">UI Clones</button>
+  </div>
+
+  <div class="projects-grid">
+
+    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="0">
+      <div class="project-img">
+        <img src="https://placehold.co/600x400/111a2e/06B6D4?text=Personal+Portfolio" alt="Personal Portfolio Website screenshot">
+        <div class="project-overlay">
+          <a href="https://github.com/akritikushwaha06/personal-site.git" class="project-btn" target="_blank" aria-label="View source code"><i class="fa-brands fa-github"></i></a>
+          <a href="https://akritipersonalsite.pages.dev" class="project-btn" target="_blank" aria-label="View live site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>Personal Portfolio Website</h3>
+        <p>My personal website showcasing my projects, skills, and work.</p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="clone" data-aos="fade-up" data-aos-delay="100">
+      <div class="project-img">
+        <img src="screenshot/chatgpt-clone.png.png" alt="ChatGPT Login UI Clone screenshot">
+        <div class="project-overlay">
+          <a href="https://github.com/akritikushwaha06/Get-Started.git" class="project-btn" target="_blank" aria-label="View source code"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>ChatGPT Login UI Clone</h3>
+        <p>A responsive login page inspired by ChatGPT with focus on UI design.</p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="clone" data-aos="fade-up" data-aos-delay="200">
+      <div class="project-img">
+        <img src="screenshot/Screenshot 2026-06-27 210655.png" alt="FITSS Clone screenshot">
+        <div class="project-overlay">
+          <a href="https://github.com/akritikushwaha06/FITSS-CLONE.git" class="project-btn" target="_blank" aria-label="View source code"><i class="fa-brands fa-github"></i></a>
+          <a href="https://tourmaline-narwhal-5d7ef2.netlify.app" class="project-btn" target="_blank" aria-label="View live site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>FITSS Clone</h3>
+        <p>A modern clothing website showcasing varieties of casual and fashionable clothing.</p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="300">
+      <div class="project-img">
+        <img src="screenshot/Screenshot 2026-06-27 225946.png" alt="Savora Restaurant Website screenshot">
+        <div class="project-overlay">
+          <a href="https://github.com/akritikushwaha06/Savora-restraunt.git" class="project-btn" target="_blank" aria-label="View source code"><i class="fa-brands fa-github"></i></a>
+          <a href="https://gleaming-melba-257535.netlify.app/" class="project-btn" target="_blank" aria-label="View live site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>Savora Restaurant Website</h3>
+        <p>A restaurant website showcasing menu, ambience, staff, and other restaurant information.</p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="400">
+      <div class="project-img">
+        <img src="screenshot/screenshot.png" alt="CA Portfolio Website screenshot">
+        <div class="project-overlay">
+          <a href="https://github.com/akritikushwaha06/CA-Portfolio.git" class="project-btn" target="_blank" aria-label="View source code"><i class="fa-brands fa-github"></i></a>
+          <a href="https://caankitakushwaha.pages.dev/" class="project-btn" target="_blank" aria-label="View live site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>CA Portfolio Website</h3>
+        <p>Portfolio website for a CA Articleship Trainee showcasing skills, education, services, and professional profile.</p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="500">
+      <div class="project-img">
+        <img src="screenshot/Caffe-Americanos-.png" alt="Caffe Americano Website screenshot">
+        <div class="project-overlay">
+          <a href="https://github.com/akritikushwaha06/caffe-americanos.git" class="project-btn" target="_blank" aria-label="View source code"><i class="fa-brands fa-github"></i></a>
+          <a href="https://caffe-americanos.pages.dev/" class="project-btn" target="_blank" aria-label="View live site"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h3>Caffe Americano Website</h3>
+        <p>A café website showcasing the menu, gallery, specialties, customer reviews, and contact information.</p>
+        <div class="project-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section class="certifications" id="certifications">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">Certifications</p>
+    <h2 class="section-title">Licenses & Achievements</h2>
+  </div>
+
+  <div class="cert-grid">
+    <div class="cert-card" data-aos="fade-up" data-aos-delay="0">
+      <div class="cert-img"><img src="certificate/AWS Certificate-1.png" alt="AWS Fundamentals of Machine Learning and Artificial Intelligence certificate"></div>
+      <div class="cert-info">
+        <h3>Fundamentals of Machine Learning and AI</h3>
+        <p class="cert-provider"><i class="fa-solid fa-building"></i> AWS Training & Certification</p>
+        <p class="cert-date"><i class="fa-solid fa-calendar"></i> Completed July 11, 2026</p>
+        <a href="certificate/AWS Certificate-1.png" class="cert-btn" target="_blank">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="cert-img"><img src="certificate/canva-essentials-certificate-1.png" alt="Canva Essentials certificate"></div>
+      <div class="cert-info">
+        <h3>Canva Essentials</h3>
+        <p class="cert-provider"><i class="fa-solid fa-building"></i> Canva Design School</p>
+        <p class="cert-date"><i class="fa-solid fa-calendar"></i> Issued May 8, 2026</p>
+        <a href="certificate/canva-essentials-certificate-1.png" class="cert-btn" target="_blank">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="cert-img"><img src="certificate/graphic-design-essentials-certificate-1.png" alt="Graphic Design Essentials certificate"></div>
+      <div class="cert-info">
+        <h3>Graphic Design Essentials</h3>
+        <p class="cert-provider"><i class="fa-solid fa-building"></i> Canva Design School</p>
+        <p class="cert-date"><i class="fa-solid fa-calendar"></i> Issued May 2, 2026</p>
+        <a href="certificate/graphic-design-essentials-certificate-1.png" class="cert-btn" target="_blank">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="cert-img"><img src="certificate/TCS soft skills-1.png" alt="TCS iON Introduction to Soft Skills certificate"></div>
+      <div class="cert-info">
+        <h3>Introduction to Soft Skills</h3>
+        <p class="cert-provider"><i class="fa-solid fa-building"></i> TCS iON, Tata Consultancy Services</p>
+        <p class="cert-date"><i class="fa-solid fa-calendar"></i> Completed May 4, 2026</p>
+        <a href="certificate/TCS soft skills-1.png" class="cert-btn" target="_blank">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <div class="cert-card" data-aos="fade-up" data-aos-delay="400">
+      <div class="cert-img"><img src="certificate/guiness world.png" alt="Guinness World Record certificate"></div>
+      <div class="cert-info">
+        <h3>Guinness World Record Creator</h3>
+        <p class="cert-provider"><i class="fa-solid fa-building"></i> iScienceWORLD & Shri Mahaprabhu Public School</p>
+        <p class="cert-date"><i class="fa-solid fa-calendar"></i> Dec 14, 2019</p>
+        <a href="certificate/guiness world.png" class="cert-btn" target="_blank">View Certificate <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+<section class="achievements" id="achievements">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">Achievements</p>
+    <h2 class="section-title">Milestones At A Glance</h2>
+  </div>
+
+  <div class="achievement-grid">
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="0">
+      <div class="achievement-icon"><i class="fa-solid fa-feather-pointed"></i></div>
+      <span class="achievement-tag">Class 4</span>
+      <h3>Poem Recitation</h3>
+      <p>2nd Prize</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="60">
+      <div class="achievement-icon"><i class="fa-solid fa-crown"></i></div>
+      <span class="achievement-tag">Class 7–8</span>
+      <h3>Head Girl</h3>
+      <p>Junior classes</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="120">
+      <div class="achievement-icon"><i class="fa-solid fa-star"></i></div>
+      <span class="achievement-tag">Class 8</span>
+      <h3>Class Perfect</h3>
+      <p>Academic recognition</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="180">
+      <div class="achievement-icon"><i class="fa-solid fa-people-arrows"></i></div>
+      <span class="achievement-tag">Class 9</span>
+      <h3>Debate Competition</h3>
+      <p>Participant</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="240">
+      <div class="achievement-icon"><i class="fa-solid fa-clipboard-user"></i></div>
+      <span class="achievement-tag">Class 11</span>
+      <h3>Class Monitor</h3>
+      <p>Elected representative</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="300">
+      <div class="achievement-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <span class="achievement-tag">Class 12</span>
+      <h3>House Captain</h3>
+      <p>Leadership role</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="360">
+      <div class="achievement-icon"><i class="fa-solid fa-microphone"></i></div>
+      <span class="achievement-tag">Competition</span>
+      <h3>English Speech</h3>
+      <p>1st Prize winner</p>
+    </div>
+    <div class="achievement-item" data-aos="fade-up" data-aos-delay="420">
+      <div class="achievement-icon"><i class="fa-solid fa-music"></i></div>
+      <span class="achievement-tag">Competition</span>
+      <h3>Solo Dance</h3>
+      <p>2nd Prize</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATISTICS ================= -->
+<section class="stats" id="stats">
+  <div class="stats-grid">
+    <div class="stat-item" data-aos="zoom-in" data-aos-delay="0">
+      <i class="fa-solid fa-diagram-project"></i>
+      <h3><span class="counter" data-target="6">0</span>+</h3>
+      <p>Projects</p>
+    </div>
+    <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+      <i class="fa-solid fa-certificate"></i>
+      <h3><span class="counter" data-target="4">0</span>+</h3>
+      <p>Certificates</p>
+    </div>
+    <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+      <i class="fa-solid fa-layer-group"></i>
+      <h3><span class="counter" data-target="6">0</span>+</h3>
+      <p>Technologies</p>
+    </div>
+    <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+      <i class="fa-solid fa-trophy"></i>
+      <h3><span class="counter" data-target="8">0</span>+</h3>
+      <p>Achievements</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="section-head" data-aos="fade-up">
+    <p class="section-tag">Contact</p>
+    <h2 class="section-title">Let's Work Together</h2>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-info" data-aos="fade-right">
+      <h3>Get In Touch</h3>
+      <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+        <div><span>Email</span><p>akritikushwaha028@gmail.com</p></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+        <div><span>GitHub</span><p>github.com/akritikushwaha06</p></div>
+      </div>
+
+      <div class="contact-socials">
+        <a href="https://github.com/akritikushwaha06" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:akritikushwaha028@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap" data-aos="fade-left">
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder=" " required>
+            <label for="name">Your Name</label>
+            <span class="error-msg">Please enter your name</span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder=" " required>
+            <label for="email">Your Email</label>
+            <span class="error-msg">Please enter a valid email</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <input type="text" id="subject" name="subject" placeholder=" " required>
+          <label for="subject">Subject</label>
+          <span class="error-msg">Please enter a subject</span>
+        </div>
+        <div class="form-group">
+          <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+          <label for="message">Your Message</label>
+          <span class="error-msg">Please enter a message</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">
+          <span class="btn-text">Send Message</span>
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Message Sent!</h3>
+        <p>Thanks for reaching out — I'll get back to you soon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+    <a href="#home" class="logo">Akriti<span>.</span>K</a>
+    <ul class="footer-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="footer-socials">
+      <a href="https://github.com/akritikushwaha06" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:akritikushwaha028@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <p class="footer-copy">&copy; <span id="year"></span> Akriti Kushwaha. All rights reserved.</p>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <img src="" alt="Enlarged view" id="lightboxImg">
+</div>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
